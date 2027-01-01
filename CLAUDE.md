@@ -224,4 +224,4 @@ When modifying code in this repository, adhere to the following standards:
 
 ## Go Version
 
-Requires Go 1.25 or later (as specified in go.mod).
+Requires Go 1.26 or later (as specified in go.mod).

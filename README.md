@@ -161,7 +161,7 @@ func structLiteral() {
 
 ### Prerequisites
 
-- Go 1.25 or later
+- Go 1.26 or later
 - [Task](https://taskfile.dev/) (optional, for running tasks)
 - [golangci-lint](https://golangci-lint.run/) (for linting)
 
